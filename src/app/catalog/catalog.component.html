@@ -1,0 +1,11 @@
+<section class="catalog-shell">
+  <div class="status-bar">
+    <h1>{{ title() }}</h1>
+  </div>
+
+  <div class="catalog-content">
+    <div *ngIf="loading()" class="loader">Loading remote catalog...</div>
+    <div *ngIf="error()" class="error">{{ error() }}</div>
+    <div id="remote-catalog-host" class="remote-host"></div>
+  </div>
+</section>

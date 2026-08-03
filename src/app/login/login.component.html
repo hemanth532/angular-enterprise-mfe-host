@@ -1,0 +1,20 @@
+<section class="login-page">
+  <div class="login-card">
+    <h2>Host Login</h2>
+    <form [formGroup]="loginForm" (ngSubmit)="submit()">
+      <label>
+        Username
+        <input type="text" formControlName="username" placeholder="Enter username" />
+      </label>
+
+      <label>
+        Password
+        <input type="password" formControlName="password" placeholder="Enter password" />
+      </label>
+
+      <button type="submit">Sign in</button>
+      <p class="error" *ngIf="error">{{ error }}</p>
+    </form>
+    <p class="hint">Use any non-empty username and password to continue.</p>
+  </div>
+</section>

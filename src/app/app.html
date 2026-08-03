@@ -1,0 +1,13 @@
+﻿<header class="host-header">
+  <div class="brand">
+    <a routerLink="/login">Angular Enterprise MFE Host</a>
+  </div>
+  <nav class="nav-links" *ngIf="authService.isAuthenticated">
+    <a routerLink="/catalog">Remote Catalog</a>
+    <button type="button" (click)="logout()">Logout</button>
+  </nav>
+</header>
+
+<main class="host-main">
+  <router-outlet></router-outlet>
+</main>
